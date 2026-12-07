@@ -1,0 +1,9 @@
+build/
+__pycache__/
+
+# libsigrok builds the driver in place, through a symlink
+driver/**/.deps/
+driver/**/.libs/
+driver/**/.dirstamp
+driver/**/*.o
+driver/**/*.lo
